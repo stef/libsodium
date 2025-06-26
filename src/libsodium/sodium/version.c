@@ -4,22 +4,31 @@
 const char *
 sodium_version_string(void)
 {
-    //return SODIUM_VERSION_STRING;
+#ifndef __zephyr__
+    return SODIUM_VERSION_STRING;
+#else
     return 0;
+#endif
 }
 
 int
 sodium_library_version_major(void)
 {
-    //return SODIUM_LIBRARY_VERSION_MAJOR;
+#ifndef __zephyr__
+    return SODIUM_LIBRARY_VERSION_MAJOR;
+#else
     return 0;
+#endif
 }
 
 int
 sodium_library_version_minor(void)
 {
-    //return SODIUM_LIBRARY_VERSION_MINOR;
+#ifndef __zephyr__
+    return SODIUM_LIBRARY_VERSION_MINOR;
+#else
     return 0;
+#endif
 }
 
 int
