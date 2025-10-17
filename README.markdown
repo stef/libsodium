@@ -10,6 +10,8 @@ Sodium is an easy-to-use software library that provides a wide range of cryptogr
 
 It is a portable, cross-compilable, installable, and packageable fork of [NaCl](http://nacl.cr.yp.to/). While maintaining API compatibility, libsodium extends functionality to improve usability and simplify the development of secure applications.
 
+The branch `zephyr-port` is really a fork of https://github.com/pmessan/libsodium-zephyr - who did an awesome job, but needed adjustment of the cmake process to make it robustly work on embedded hardware, most of it was already in place, only few adjustments were necessary.
+
 ---
 
 ## Key Features

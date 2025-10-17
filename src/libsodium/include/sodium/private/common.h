@@ -1,6 +1,7 @@
 #ifndef common_H
 #define common_H 1
 
+#ifndef __ZEPHYR__
 #if !defined(_MSC_VER) && !defined(DEV_MODE) && 1
 # warning *** This is unstable, untested, development code.
 # warning *** It might not compile. It might not work as expected.
@@ -14,6 +15,7 @@
 # warning *** The library is being compiled using an undocumented method.
 # warning *** This is not supported. It has not been tested, it might not
 # warning *** work as expected, and performance is likely to be suboptimal.
+#endif
 #endif
 
 #include <stdint.h>
